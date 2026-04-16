@@ -1,0 +1,65 @@
+framework,task_id,category,completed,quality_score,latency_seconds,tokens_used,failure_mode,output_preview
+CrewAI,IS_01,Information Synthesis,True,5,4.59,893,none,"**Transformer and RNN Architectures: A Comparative Analysis**
+
+The field of natural language processing (NLP) has witnessed significant advancements with the introduction of transformer and recurrent "
+CrewAI,IS_02,Information Synthesis,True,5,6.02,1796,none,"**Introduction**
+
+Machine learning is a subset of artificial intelligence that involves training algorithms to make predictions or take actions based on data. Two fundamental types of machine learning"
+CrewAI,CG_01,Code Generation,True,5,3.58,1046,none,"**Top-3 Most Frequent Elements Function**
+=====================================
+
+Below is a Python function that uses the `Counter` class from the `collections` module to count the frequency of each e"
+CrewAI,CG_02,Code Generation,True,5,4.25,1224,none,"**Computing Mean, Median, and Standard Deviation of Numeric Columns in a CSV File**
+====================================================================================
+
+This task involves building a "
+CrewAI,PL_01,Planning,True,5,4.67,1284,none,"**7-Day Study Plan for Machine Learning Exam Preparation**
+
+To help students prepare for their machine learning exam, we've created a comprehensive 7-day study plan. Each day focuses on a specific top"
+AutoGen,IS_01,Information Synthesis,False,1,10.33,0,RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b,
+AutoGen,IS_02,Information Synthesis,True,5,20.57,2930,none,"Compare supervised learning vs reinforcement 
+learning. Cover: definition, how training works, 
+real-world applications, and limitations of each. 
+Output a structured comparison. **Supervised Learning"
+AutoGen,CG_01,Code Generation,True,5,18.17,2089,none,"Write a Python function that takes a list 
+of integers and returns the top-3 most frequent elements. 
+Then write 3 unit tests for it using pytest. ### Top-3 Most Frequent Elements Function
+
+```python
+"
+AutoGen,CG_02,Code Generation,True,5,24.23,2448,none,"Build a Python script that reads a CSV file, 
+computes mean, median and standard deviation for each 
+numeric column, and outputs a summary report as a 
+dictionary. **Summary Report Generator**
+======="
+AutoGen,PL_01,Planning,True,5,29.65,2947,none,"Create a 7-day study plan for a student 
+preparing for a machine learning exam. Include: daily 
+topics, resources, practice problems, and revision 
+strategy. Output as a structured day-by-day plan. **"
+LangGraph,IS_01,Information Synthesis,True,5,4.39,547,none,"**Research Summary: Transformer vs RNN Architectures**
+
+### Introduction
+Transformer and RNN (Recurrent Neural Network) architectures are two popular deep learning models used for sequence-to-sequence"
+LangGraph,IS_02,Information Synthesis,True,5,11.94,805,none,"**Comparison of Supervised Learning and Reinforcement Learning**
+===========================================================
+
+### **Definition**
+
+*   **Supervised Learning**: A type of machine learnin"
+LangGraph,CG_01,Code Generation,True,5,7.35,488,none,"## Top-3 Most Frequent Elements Function
+### Function Description
+
+The function `top_3_most_frequent` takes a list of integers as input and returns the top-3 most frequent elements.
+
+### Code
+
+```pyth"
+LangGraph,CG_02,Code Generation,True,5,12.26,890,none,"**Summary Statistics Script**
+================================
+
+### Overview
+
+This Python script reads a CSV file, computes the mean, median, and standard deviation for each numeric column, and output"
+LangGraph,PL_01,Planning,True,5,16.31,800,none,"## 7-Day Study Plan for Machine Learning Exam
+### Day 1: Introduction to Machine Learning and Data Preprocessing
+* **Topic**: Introduction to Machine Learning, types of Machine Learning, and Data Prep"
